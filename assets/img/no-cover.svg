@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 169" role="img" aria-label="Capa indisponível">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4fa548"/>
+      <stop offset="1" stop-color="#2f6f2a"/>
+    </linearGradient>
+  </defs>
+  <rect width="260" height="169" fill="url(#g)"/>
+  <circle cx="130" cy="80" r="34" fill="#ffffff" fill-opacity="0.16"/>
+  <path d="M118 62l34 18-34 18z" fill="#ffffff" fill-opacity="0.9"/>
+  <text x="130" y="140" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" fill-opacity="0.85" text-anchor="middle">JOGALO</text>
+</svg>

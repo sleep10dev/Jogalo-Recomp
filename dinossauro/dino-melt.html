@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jogar Dino Melt no Jogalo</title>
+<meta name="description" content="Esse pequeno dinossauro escapou da chuva de meteoros mas acabou caindo em um buraco que o levou a um estranho lugar no subsolo. Agora ele precisa de sua ajuda para conseguir encont">
+<link rel="icon" href="../assets/img/favicon.ico">
+<link rel="stylesheet" href="../assets/css/jogalo.css">
+</head>
+<body class="page-game">
+<a class="skip-link" href="#main">Ir para o conteúdo</a>
+<header class="site-header">
+  <div class="site-header__inner">
+    <button class="menu-toggle" type="button" data-menu-toggle aria-label="Abrir menu de canais" aria-expanded="false" aria-controls="sidebar">☰</button>
+    <a class="brand" href="../index.html"><img src="../assets/img/logo.png" alt="Jogalo — página inicial" width="132" height="30"></a>
+    <form class="header-search" action="../busca/index.html" method="get" role="search" data-search-form>
+      <label class="visually-hidden" for="q">Buscar jogos</label>
+      <input id="q" type="search" name="q" placeholder="Busque jogos" autocomplete="off" data-search-input>
+      <button type="submit" aria-label="Buscar">Buscar</button>
+    </form>
+  </div>
+</header>
+<div class="shell">
+<nav class="sidebar" id="sidebar" aria-label="Canais de jogos">
+<p class="sidebar__group">DESTAQUES</p>
+<ul class="channel-list">
+<li><a href="../top/index.html"><img src="../assets/img/icons/top.svg" alt="" width="52" height="34" loading="lazy"><span>Melhores Jogos</span></a></li>
+<li><a href="../novos/index.html"><img src="../assets/img/icons/novos.svg" alt="" width="52" height="34" loading="lazy"><span>Jogos Novos</span></a></li>
+</ul>
+<p class="sidebar__group">TOP CANAIS</p>
+<ul class="channel-list">
+<li><a href="../tiro/index.html"><img src="../assets/img/icons/tiro.png" alt="" width="52" height="34" loading="lazy"><span>Tiro</span></a></li>
+<li><a href="../futebol/index.html"><img src="../assets/img/icons/futebol.png" alt="" width="52" height="34" loading="lazy"><span>Futebol</span></a></li>
+<li><a href="../vestir/index.html"><img src="../assets/img/icons/vestir.png" alt="" width="52" height="34" loading="lazy"><span>Vestir</span></a></li>
+<li><a href="../meninas/index.html"><img src="../assets/img/icons/meninas.png" alt="" width="52" height="34" loading="lazy"><span>Meninas</span></a></li>
+<li><a href="../carros/index.html"><img src="../assets/img/icons/carros.png" alt="" width="52" height="34" loading="lazy"><span>Carros</span></a></li>
+<li><a href="../moto/index.html"><img src="../assets/img/icons/moto.png" alt="" width="52" height="34" loading="lazy"><span>Moto</span></a></li>
+<li><a href="../cozinhar/index.html"><img src="../assets/img/icons/cozinhar.png" alt="" width="52" height="34" loading="lazy"><span>Cozinhar</span></a></li>
+<li><a href="../2-jogadores/index.html"><img src="../assets/img/icons/2-jogadores.png" alt="" width="52" height="34" loading="lazy"><span>2 Jogadores</span></a></li>
+<li><a href="../luta/index.html"><img src="../assets/img/icons/luta.png" alt="" width="52" height="34" loading="lazy"><span>Luta</span></a></li>
+<li><a href="../corrida-e-veiculos/index.html"><img src="../assets/img/icons/corrida-e-veiculos.png" alt="" width="52" height="34" loading="lazy"><span>Corrida</span></a></li>
+<li><a href="../jogos-de-terror/index.html"><img src="../assets/img/icons/jogos-de-terror.png" alt="" width="52" height="34" loading="lazy"><span>Terror</span></a></li>
+<li><a href="../fazenda/index.html"><img src="../assets/img/icons/fazenda.png" alt="" width="52" height="34" loading="lazy"><span>Fazenda</span></a></li>
+<li><a href="../infantis/index.html"><img src="../assets/img/icons/infantis.png" alt="" width="52" height="34" loading="lazy"><span>Infantis</span></a></li>
+<li><a href="../raciocinio-e-habilidade/index.html"><img src="../assets/img/icons/raciocinio-e-habilidade.png" alt="" width="52" height="34" loading="lazy"><span>Raciocínio</span></a></li>
+</ul>
+<p class="sidebar__group">PERSONAGENS</p>
+<ul class="channel-list">
+<li><a href="../barbie/index.html"><img src="../assets/img/icons/barbie.png" alt="" width="52" height="34" loading="lazy"><span>Barbie</span></a></li>
+<li><a href="../mario/index.html"><img src="../assets/img/icons/mario.png" alt="" width="52" height="34" loading="lazy"><span>Mario</span></a></li>
+<li><a href="../frozen/index.html"><img src="../assets/img/icons/frozen.png" alt="" width="52" height="34" loading="lazy"><span>Frozen</span></a></li>
+<li><a href="../minecraft/index.html"><img src="../assets/img/icons/minecraft.png" alt="" width="52" height="34" loading="lazy"><span>Minecraft</span></a></li>
+<li><a href="../bob-esponja/index.html"><img src="../assets/img/icons/bob-esponja.png" alt="" width="52" height="34" loading="lazy"><span>Bob Esponja</span></a></li>
+<li><a href="../fnaf/index.html"><img src="../assets/img/icons/fnaf.png" alt="" width="52" height="34" loading="lazy"><span>FNAF</span></a></li>
+<li><a href="../pou/index.html"><img src="../assets/img/icons/pou.png" alt="" width="52" height="34" loading="lazy"><span>Pou</span></a></li>
+<li><a href="../pokemon/index.html"><img src="../assets/img/icons/pokemon.png" alt="" width="52" height="34" loading="lazy"><span>Pokemon</span></a></li>
+<li><a href="../sonic/index.html"><img src="../assets/img/icons/sonic.png" alt="" width="52" height="34" loading="lazy"><span>Sonic</span></a></li>
+<li><a href="../homem-aranha/index.html"><img src="../assets/img/icons/homem-aranha.png" alt="" width="52" height="34" loading="lazy"><span>Homem Aranha</span></a></li>
+<li><a href="../dora-aventureira/index.html"><img src="../assets/img/icons/dora-aventureira.png" alt="" width="52" height="34" loading="lazy"><span>Dora Aventureira</span></a></li>
+<li><a href="../jogos-de-gta/index.html"><img src="../assets/img/icons/jogos-de-gta.png" alt="" width="52" height="34" loading="lazy"><span>GTA</span></a></li>
+<li><a href="../ben-10/index.html"><img src="../assets/img/icons/ben-10.png" alt="" width="52" height="34" loading="lazy"><span>Ben 10</span></a></li>
+<li><a href="../naruto/index.html"><img src="../assets/img/icons/naruto.png" alt="" width="52" height="34" loading="lazy"><span>Naruto</span></a></li>
+<li><a href="../agua-e-fogo/index.html"><img src="../assets/img/icons/agua-e-fogo.png" alt="" width="52" height="34" loading="lazy"><span>Fogo e Água</span></a></li>
+<li><a href="../peppa/index.html"><img src="../assets/img/icons/peppa.png" alt="" width="52" height="34" loading="lazy"><span>Peppa</span></a></li>
+</ul>
+<p class="sidebar__group">MENINAS</p>
+<ul class="channel-list">
+<li><a href="../polly/index.html"><img src="../assets/img/icons/polly.png" alt="" width="52" height="34" loading="lazy"><span>Polly</span></a></li>
+<li><a href="../bebes/index.html"><img src="../assets/img/icons/bebes.png" alt="" width="52" height="34" loading="lazy"><span>Bebes</span></a></li>
+<li><a href="../moda/index.html"><img src="../assets/img/icons/moda.png" alt="" width="52" height="34" loading="lazy"><span>Moda</span></a></li>
+<li><a href="../bolo/index.html"><img src="../assets/img/icons/bolo.png" alt="" width="52" height="34" loading="lazy"><span>Bolo</span></a></li>
+<li><a href="../maquiagem/index.html"><img src="../assets/img/icons/maquiagem.png" alt="" width="52" height="34" loading="lazy"><span>Maquiar</span></a></li>
+<li><a href="../cabelereiro/index.html"><img src="../assets/img/icons/cabelereiro.png" alt="" width="52" height="34" loading="lazy"><span>Cabeleireiro</span></a></li>
+<li><a href="../monster-high/index.html"><img src="../assets/img/icons/monster-high.png" alt="" width="52" height="34" loading="lazy"><span>Monster high</span></a></li>
+<li><a href="../arrumar-casas/index.html"><img src="../assets/img/icons/arrumar-casas.png" alt="" width="52" height="34" loading="lazy"><span>Arrumar Casas</span></a></li>
+<li><a href="../sara/index.html"><img src="../assets/img/icons/sara.png" alt="" width="52" height="34" loading="lazy"><span>Sara</span></a></li>
+<li><a href="../elsa/index.html"><img src="../assets/img/icons/elsa.png" alt="" width="52" height="34" loading="lazy"><span>Elsa</span></a></li>
+<li><a href="../princesas/index.html"><img src="../assets/img/icons/princesas.png" alt="" width="52" height="34" loading="lazy"><span>Princesas</span></a></li>
+<li><a href="../bebe-hazel/index.html"><img src="../assets/img/icons/bebe-hazel.png" alt="" width="52" height="34" loading="lazy"><span>Bebê Hazel</span></a></li>
+<li><a href="../manicure/index.html"><img src="../assets/img/icons/manicure.png" alt="" width="52" height="34" loading="lazy"><span>Manicure</span></a></li>
+<li><a href="../namoro/index.html"><img src="../assets/img/icons/namoro.png" alt="" width="52" height="34" loading="lazy"><span>Namoro</span></a></li>
+</ul>
+<p class="sidebar__group">VEÍCULOS</p>
+<ul class="channel-list">
+<li><a href="../caminhao/index.html"><img src="../assets/img/icons/caminhao.png" alt="" width="52" height="34" loading="lazy"><span>Caminhão</span></a></li>
+<li><a href="../estacionar/index.html"><img src="../assets/img/icons/estacionar.png" alt="" width="52" height="34" loading="lazy"><span>Estacionar</span></a></li>
+<li><a href="../motocross/index.html"><img src="../assets/img/icons/motocross.png" alt="" width="52" height="34" loading="lazy"><span>Motocross</span></a></li>
+<li><a href="../onibus/index.html"><img src="../assets/img/icons/onibus.png" alt="" width="52" height="34" loading="lazy"><span>Ônibus</span></a></li>
+<li><a href="../bicicleta/index.html"><img src="../assets/img/icons/bicicleta.png" alt="" width="52" height="34" loading="lazy"><span>Bicicleta</span></a></li>
+<li><a href="../taxi/index.html"><img src="../assets/img/icons/taxi.png" alt="" width="52" height="34" loading="lazy"><span>Taxi</span></a></li>
+<li><a href="../trator/index.html"><img src="../assets/img/icons/trator.png" alt="" width="52" height="34" loading="lazy"><span>Trator</span></a></li>
+<li><a href="../helicoptero/index.html"><img src="../assets/img/icons/helicoptero.png" alt="" width="52" height="34" loading="lazy"><span>Helicóptero</span></a></li>
+<li><a href="../tanque/index.html"><img src="../assets/img/icons/tanque.png" alt="" width="52" height="34" loading="lazy"><span>Tanque</span></a></li>
+<li><a href="../carretas/index.html"><img src="../assets/img/icons/carretas.png" alt="" width="52" height="34" loading="lazy"><span>Carretas</span></a></li>
+<li><a href="../drift/index.html"><img src="../assets/img/icons/drift.png" alt="" width="52" height="34" loading="lazy"><span>Drift</span></a></li>
+<li><a href="../naves/index.html"><img src="../assets/img/icons/naves.png" alt="" width="52" height="34" loading="lazy"><span>Naves</span></a></li>
+<li><a href="../quadriciclo/index.html"><img src="../assets/img/icons/quadriciclo.png" alt="" width="52" height="34" loading="lazy"><span>Quadriciclo</span></a></li>
+<li><a href="../jipe/index.html"><img src="../assets/img/icons/jipe.png" alt="" width="52" height="34" loading="lazy"><span>Jipe</span></a></li>
+</ul>
+<p class="sidebar__group">ESPORTES</p>
+<ul class="channel-list">
+<li><a href="../sinuca/index.html"><img src="../assets/img/icons/sinuca.png" alt="" width="52" height="34" loading="lazy"><span>Sinuca</span></a></li>
+<li><a href="../skate/index.html"><img src="../assets/img/icons/skate.png" alt="" width="52" height="34" loading="lazy"><span>Skate</span></a></li>
+<li><a href="../basquete/index.html"><img src="../assets/img/icons/basquete.png" alt="" width="52" height="34" loading="lazy"><span>Basquete</span></a></li>
+<li><a href="../parkour/index.html"><img src="../assets/img/icons/parkour.png" alt="" width="52" height="34" loading="lazy"><span>Parkour</span></a></li>
+<li><a href="../pesca/index.html"><img src="../assets/img/icons/pesca.png" alt="" width="52" height="34" loading="lazy"><span>Pesca</span></a></li>
+<li><a href="../penalti/index.html"><img src="../assets/img/icons/penalti.png" alt="" width="52" height="34" loading="lazy"><span>Penalti</span></a></li>
+<li><a href="../goleiro/index.html"><img src="../assets/img/icons/goleiro.png" alt="" width="52" height="34" loading="lazy"><span>Goleiro</span></a></li>
+<li><a href="../tenis/index.html"><img src="../assets/img/icons/tenis.png" alt="" width="52" height="34" loading="lazy"><span>Tênis</span></a></li>
+<li><a href="../volei/index.html"><img src="../assets/img/icons/volei.png" alt="" width="52" height="34" loading="lazy"><span>Vôlei</span></a></li>
+<li><a href="../ping-pong/index.html"><img src="../assets/img/icons/ping-pong.png" alt="" width="52" height="34" loading="lazy"><span>Ping Pong</span></a></li>
+<li><a href="../surf/index.html"><img src="../assets/img/icons/surf.png" alt="" width="52" height="34" loading="lazy"><span>Surf</span></a></li>
+<li><a href="../boliche/index.html"><img src="../assets/img/icons/boliche.png" alt="" width="52" height="34" loading="lazy"><span>Boliche</span></a></li>
+<li><a href="../golfe/index.html"><img src="../assets/img/icons/golfe.png" alt="" width="52" height="34" loading="lazy"><span>Golfe</span></a></li>
+<li><a href="../boxe/index.html"><img src="../assets/img/icons/boxe.png" alt="" width="52" height="34" loading="lazy"><span>Boxe</span></a></li>
+</ul>
+<p class="sidebar__group">DIVERSOS</p>
+<ul class="channel-list">
+<li><a href="../friv/index.html"><img src="../assets/img/icons/friv.png" alt="" width="52" height="34" loading="lazy"><span>Friv</span></a></li>
+<li><a href="../cirurgia/index.html"><img src="../assets/img/icons/cirurgia.png" alt="" width="52" height="34" loading="lazy"><span>Cirurgia</span></a></li>
+<li><a href="../zumbi/index.html"><img src="../assets/img/icons/zumbi.png" alt="" width="52" height="34" loading="lazy"><span>Zumbi</span></a></li>
+<li><a href="../guerra/index.html"><img src="../assets/img/icons/guerra.png" alt="" width="52" height="34" loading="lazy"><span>Guerra</span></a></li>
+<li><a href="../aventura/index.html"><img src="../assets/img/icons/aventura.png" alt="" width="52" height="34" loading="lazy"><span>Aventura</span></a></li>
+<li><a href="../restaurante/index.html"><img src="../assets/img/icons/restaurante.png" alt="" width="52" height="34" loading="lazy"><span>Restaurante</span></a></li>
+<li><a href="../escape/index.html"><img src="../assets/img/icons/escape.png" alt="" width="52" height="34" loading="lazy"><span>Escape</span></a></li>
+<li><a href="../quebra-cabeca/index.html"><img src="../assets/img/icons/quebra-cabeca.png" alt="" width="52" height="34" loading="lazy"><span>Quebra Cabeça</span></a></li>
+<li><a href="../jogos-io/index.html"><img src="../assets/img/icons/jogos-io.png" alt="" width="52" height="34" loading="lazy"><span>Jogos io</span></a></li>
+<li><a href="../dinossauro/index.html" aria-current="page"><img src="../assets/img/icons/dinossauro.png" alt="" width="52" height="34" loading="lazy"><span>Dinossauro</span></a></li>
+</ul>
+<p class="sidebar__group">TODOS OS CANAIS</p>
+<ul class="channel-list"><li><a href="../canais/index.html"><span class="channel-icon--fallback" aria-hidden="true">☰</span><span>Ver todos os 84 canais</span></a></li></ul>
+</nav>
+<main id="main">
+<nav class="breadcrumb" aria-label="Você está aqui">
+  <a href="../index.html">Jogos online</a><span class="sep">›</span>
+  <a href="../dinossauro/index.html">Dinossauro</a><span class="sep">›</span>
+  <span>Dino Melt</span>
+</nav>
+<article class="game-hero">
+  <h1>Dino Melt</h1>
+  <p class="game-meta">
+    <span>Canal: <a href="../dinossauro/index.html">Dinossauro</a></span>
+    <span>HTML5</span>
+    <span>800×450</span>
+  </p>
+  <div class="game-stage" id="game-stage"
+       data-type="iframe"
+       data-src="https://www.gameflare.com/embed/dino-melt/"
+       data-remote="https://www.gameflare.com/embed/dino-melt/"
+       data-fallback="https://www.jogalo.com/dinossauro/dino-melt.html"
+       data-width="800"
+       data-height="450"
+       data-id="16975"
+       data-name="Dino Melt"
+       data-img="13409bd.jpg"
+       data-path="dinossauro/dino-melt.html">
+    <div class="game-toolbar" role="toolbar" aria-label="Controles do jogo">
+      <span class="game-toolbar__title">Dino Melt</span>
+      <button class="toolbar-btn" type="button" data-like aria-pressed="false" title="Marcar como Gostei">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M2 10h4v11H2zM7 21h9.3a3 3 0 0 0 2.9-2.3l1.7-7A3 3 0 0 0 18 8h-4.4l.7-3.4A2.6 2.6 0 0 0 11.8 2L7 10z"/></svg>
+        <span class="toolbar-btn__text">Gostei</span>
+      </button>
+      <button class="toolbar-btn" type="button" data-fullscreen aria-pressed="false" title="Tela cheia (F)">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M4 4h6v2H6v4H4zM14 4h6v6h-2V6h-4zM4 14h2v4h4v2H4zM18 14h2v6h-6v-2h4z"/></svg>
+        <span class="toolbar-btn__text">Tela cheia</span>
+      </button>
+      <a class="toolbar-btn" href="../index.html" title="Página inicial">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 3 2 12h3v9h6v-6h2v6h6v-9h3z"/></svg>
+        <span class="toolbar-btn__text">Início</span>
+      </a>
+      <a class="toolbar-btn" href="../dinossauro/index.html" title="Voltar ao canal">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M11 5 3 12l8 7v-4h10v-6H11z"/></svg>
+        <span class="toolbar-btn__text">Voltar</span>
+      </a>
+    </div>
+    <div class="game-frame">
+      <div class="game-frame__inner">
+        <div class="game-loader"><img src="../assets/img/loader.gif" alt="" width="32" height="32"><span>Carregando Dino Melt…</span></div>
+      </div>
+    </div>
+  </div>
+</article>
+<div class="game-info">
+  <div>
+    <h2>Sobre o jogo</h2>
+    <p>Esse pequeno dinossauro escapou da chuva de meteoros mas acabou caindo em um buraco que o levou a um estranho lugar no subsolo. Agora ele precisa de sua ajuda para conseguir encontrar o caminho de volta para a superfície. Embarque nessa incrível e perigosa aventura ao lado do simpático dinossauro. Divirta-se!</p>
+    <ul class="channel-links">
+      <li><a href="../dinossauro/index.html">Mais jogos de Dinossauro</a></li>
+      <li><a href="../canais/index.html">Todos os canais</a></li>
+    </ul>
+  </div>
+  <div class="game-controls">
+  <h3>Controles</h3>
+  <ul class="key-list"><li>← Esquerda</li><li>→ Direita</li><li>↑ Cima</li><li>↓ Baixo</li><li>A</li><li>S</li><li>D</li></ul>
+</div>
+</div>
+<section class="section" style="margin-top:28px">
+  <div class="section__head"><h2>Jogos parecidos</h2></div>
+  <ul class="game-grid">
+<li class="game-card">
+  <a class="game-card__link" href="../dinossauro/la-rex.html" title="La Rex">
+    <span class="game-card__cover"><img src="../assets/img/thumbs/1337ee2.jpg" alt="La Rex" loading="lazy" decoding="async" width="180" height="117"></span>
+    <strong class="game-card__name">La Rex</strong>
+  </a>
+</li>
+<li class="game-card">
+  <a class="game-card__link" href="../acao-e-aventura/hopy-go-go.html" title="Hopy Go Go">
+    <span class="game-card__cover"><img src="../assets/img/thumbs/26371332a71.jpg" alt="Hopy Go Go" loading="lazy" decoding="async" width="180" height="117"></span>
+    <strong class="game-card__name">Hopy Go Go</strong>
+  </a>
+</li>
+<li class="game-card">
+  <a class="game-card__link" href="../achar-objetos/dinosaur-land.html" title="Dinosaur Land">
+    <span class="game-card__cover"><img src="../assets/img/thumbs/133af4e.jpg" alt="Dinosaur Land" loading="lazy" decoding="async" width="180" height="117"></span>
+    <strong class="game-card__name">Dinosaur Land</strong>
+  </a>
+</li>
+<li class="game-card">
+  <a class="game-card__link" href="../tiro/dinosaur-killer-3d.html" title="Dinosaur Killer 3d">
+    <span class="game-card__cover"><img src="../assets/img/thumbs/1337c25.jpg" alt="Dinosaur Killer 3d" loading="lazy" decoding="async" width="180" height="117"></span>
+    <strong class="game-card__name">Dinosaur Killer 3d</strong>
+  </a>
+</li>
+<li class="game-card">
+  <a class="game-card__link" href="../robos/dino-robot-allosaurus.html" title="Dino Robot Allosaurus">
+    <span class="game-card__cover"><img src="../assets/img/thumbs/20176217.jpg" alt="Dino Robot Allosaurus" loading="lazy" decoding="async" width="180" height="117"></span>
+    <strong class="game-card__name">Dino Robot Allosaurus</strong>
+  </a>
+</li>
+<li class="game-card">
+  <a class="game-card__link" href="../escape/escape-dinosaur-island.html" title="Escape Dinosaur Island">
+    <span class="game-card__cover"><img src="../assets/img/thumbs/20187161.jpg" alt="Escape Dinosaur Island" loading="lazy" decoding="async" width="180" height="117"></span>
+    <strong class="game-card__name">Escape Dinosaur Island</strong>
+  </a>
+</li>
+<li class="game-card">
+  <a class="game-card__link" href="../aventura/dino-shift-2.html" title="Dino Shift 2">
+    <span class="game-card__cover"><img src="../assets/img/thumbs/1337e9f.jpg" alt="Dino Shift 2" loading="lazy" decoding="async" width="180" height="117"></span>
+    <strong class="game-card__name">Dino Shift 2</strong>
+  </a>
+</li>
+<li class="game-card">
+  <a class="game-card__link" href="../escape/theropods.html" title="Theropods">
+    <span class="game-card__cover"><img src="../assets/img/thumbs/133ac63.jpg" alt="Theropods" loading="lazy" decoding="async" width="180" height="117"></span>
+    <strong class="game-card__name">Theropods</strong>
+  </a>
+</li>
+<li class="game-card">
+  <a class="game-card__link" href="../dinossauro-rex/rio-rex.html" title="Rio Rex">
+    <span class="game-card__cover"><img src="../assets/img/thumbs/134357e.jpg" alt="Rio Rex" loading="lazy" decoding="async" width="180" height="117"></span>
+    <strong class="game-card__name">Rio Rex</strong>
+  </a>
+</li>
+<li class="game-card">
+  <a class="game-card__link" href="../aventura/lift-up.html" title="Lift Up">
+    <span class="game-card__cover"><img src="../assets/img/thumbs/20187163.jpg" alt="Lift Up" loading="lazy" decoding="async" width="180" height="117"></span>
+    <strong class="game-card__name">Lift Up</strong>
+  </a>
+</li>
+<li class="game-card">
+  <a class="game-card__link" href="../dinossauro/dino-meat-hunt-extra.html" title="Dino Meat Hunt Extra">
+    <span class="game-card__cover"><img src="../assets/img/thumbs/133aa81.jpg" alt="Dino Meat Hunt Extra" loading="lazy" decoding="async" width="180" height="117"></span>
+    <strong class="game-card__name">Dino Meat Hunt Extra</strong>
+  </a>
+</li>
+<li class="game-card">
+  <a class="game-card__link" href="../bicicleta/jogo-bike-rex.html" title="Bike Rex">
+    <span class="game-card__cover"><img src="../assets/img/thumbs/7eb13303cf.jpg" alt="Bike Rex" loading="lazy" decoding="async" width="180" height="117"></span>
+    <strong class="game-card__name">Bike Rex</strong>
+  </a>
+</li>
+</ul>
+</section>
+</main>
+</div>
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <div>
+      <h4>Jogos online do Jogalo</h4>
+      <p>Seja bem-vindo ao Jogalo, aqui você encontra os melhores jogos online da internet. Jogue totalmente grátis sem instalar nada!</p>
+      <div class="footer-links">
+        <a href="../contato.html">Contato</a>
+        <a href="../canais/index.html">Canais</a>
+        <a href="../privacidade.html">Privacidade</a>
+      </div>
+      <a href="../index.html"><img class="footer-logo" src="../assets/img/jogalo.png" alt="Jogalo" width="150" height="34" loading="lazy"></a>
+    </div>
+    <div>
+      <h4>Canais populares</h4>
+      <ul><li><a href="../vestir/index.html">Jogos de Vestir</a></li>
+<li><a href="../barbie/index.html">Jogos da Barbie</a></li>
+<li><a href="../tiro/index.html">Jogos de Tiro</a></li>
+<li><a href="../futebol/index.html">Jogos de Futebol</a></li>
+<li><a href="../meninas/index.html">Jogos de Meninas</a></li>
+<li><a href="../carros/index.html">Jogos de Carros</a></li>
+<li><a href="../moto/index.html">Jogos de Moto</a></li>
+<li><a href="../mario/index.html">Jogos do Mario</a></li>
+<li><a href="../friv/index.html">Jogos Friv</a></li>
+<li><a href="../2-jogadores/index.html">Jogos de 2 Jogadores</a></li>
+<li><a href="../polly/index.html">Jogos da Polly</a></li>
+<li><a href="../luta/index.html">Jogos de Luta</a></li>
+<li><a href="../frozen/index.html">Jogos da Frozen</a></li>
+<li><a href="../jogos-de-gta/index.html">Jogos de GTA</a></li>
+<li><a href="../corrida-e-veiculos/index.html">Jogos de Corrida</a></li>
+<li><a href="../minecraft/index.html">Jogos do Minecraft</a></li>
+<li><a href="../jogos-io/index.html">Jogos .io</a></li>
+<li><a href="../jogos-de-terror/index.html">Jogos de Terror</a></li>
+<li><a href="../bob-esponja/index.html">Jogos do Bob Esponja</a></li>
+<li><a href="../cozinhar/index.html">Jogos de Culinária</a></li></ul>
+    </div>
+    <div>
+      <h4>Jogos populares</h4>
+      <ul><li><a href="../jogos-io/agario.html">Agario</a></li>
+<li><a href="../aventura/slither-io.html">Slither.io</a></li>
+<li><a href="../veiculos/happy-wheels.html">Happy Wheels</a></li>
+<li><a href="../jogos-de-gta/jogo-gta-san-andreas.html">GTA San Andreas</a></li>
+<li><a href="../acao-e-aventura/fogo-e-agua.html">Fogo e Água</a></li>
+<li><a href="../sinuca/billiards.html">Billiards</a></li>
+<li><a href="../aventura/bad-ice-cream-3.html">Bad Ice Cream 3</a></li>
+<li><a href="../tiro/superfighters.html">Superfighters</a></li></ul>
+      <div class="social">
+        <a href="https://www.facebook.com/JogaloOficial" rel="noopener noreferrer" target="_blank" aria-label="Jogalo no Facebook">fb</a>
+        <a href="https://www.youtube.com/user/jogalovideos" rel="noopener noreferrer" target="_blank" aria-label="Jogalo no YouTube">yt</a>
+        <a href="https://www.jogalo.com/rss.xml" rel="noopener noreferrer" target="_blank" aria-label="Feed RSS do Jogalo">rss</a>
+      </div>
+    </div>
+  </div>
+  <p class="copyright">© DIREITOS RESERVADOS 2006 - 2026 — Jogalo reconstruído a partir do acervo original.</p>
+</footer>
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/player.js" defer></script>
+</body>
+</html>

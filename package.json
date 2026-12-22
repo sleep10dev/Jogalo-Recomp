@@ -1,0 +1,26 @@
+{
+  "name": "jogalo-reborn",
+  "productName": "Jogalo Reborn",
+  "version": "1.0.0",
+  "description": "Jogalo Reborn — 2.489 jogos do portal Jogalo com Ruffle embutido, para desktop e Android.",
+  "main": "desktop/main.cjs",
+  "private": true,
+  "license": "SEE LICENSE IN README.md",
+  "scripts": {
+    "start": "node tools/serve.mjs 4180",
+    "desktop": "electron .",
+    "site:build": "node _build/build.mjs",
+    "site:pack": "node tools/pack-site.mjs",
+    "games:fetch": "node tools/fetch-games.mjs",
+    "build:desktop": "node tools/build-desktop.mjs",
+    "build:android": "bash tools/build-android.sh",
+    "verify": "node _build/check-links.mjs && node _build/browser-test.mjs"
+  },
+  "devDependencies": {
+    "electron": "^44.10.2",
+    "puppeteer-core": "^24.0.0"
+  },
+  "allowScripts": {
+    "electron@44.13.3": true
+  }
+}

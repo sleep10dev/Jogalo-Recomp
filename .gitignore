@@ -1,0 +1,10 @@
+node_modules/
+.cache/
+dist/
+_legacy/
+assets/swf/*.swf
+_build/pages.txt
+android/app/src/main/assets/www/
+android/build/
+android/android-keys/
+dist/web/

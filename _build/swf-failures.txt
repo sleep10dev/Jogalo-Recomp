@@ -1,0 +1,17 @@
+http://onlinegames.alawar.com.pt/onlinegames/unpacked/pt/farm-frenzy/preloader.swf?link=http%3A%2F%2Feu.alawar.com%2Fdownload%2FFarmFrenzyPt_13478.exe fetch failed
+https://www8.agame.com/a10/ssf2v09/ssf2v09.swf?gp=1 ENOENT: no such file or directory, open 'C:\Users\User\Downloads\Projetos\jogalo.com\assets\swf\ssf2v09.swf?gp=1'
+http://i.cdn.turner.com/toonla/images/copatoon/game/pt/main.swf HTTP 404
+http://onlinegames.alawar.com.pt/onlinegames/unpacked/pt/the-treasures-of-montezuma/game_eng.swf?language=pt&country=BR&link=http%3A%2F%2Feu.alawar.com%2Fdownload%2FTheTreasuresOfMontezumaPt_13478.exe fetch failed
+https://cdn.addictinggames.com/newGames/action-games/badboys/badboys.swf HTTP 530
+http://flash.dofreegames.com/game/fl_8/20100811/grand-theft-auto.swf fetch failed
+https://cdn.addictinggames.com/newGames/action-games/badboys2/badboys2.swf HTTP 530
+http://flash.dofreegames.com/game/fl_12/20140117/fireboy-&-watergirl-crazy-defense.swf fetch failed
+http://flash.dofreegames.com/game/fl_11/20130531/fireboy-watergirl-in-magic-land.swf fetch failed
+http://flash.dofreegames.com/game/fl_11/20131220/fireboy-&-watergirl-visit-alcatraz.swf fetch failed
+http://flash.dofreegames.com/game/fl_11/20131112/watergirl-escape-from-hell.swf fetch failed
+http://flash.dofreegames.com/game/fl_11/20130712/fireboy-watergirl-go-home.swf fetch failed
+http://onlinegames.alawar.com.pt/onlinegames/unpacked/pt/farm-frenzy-2/game_eng.swf?language=pt&country=BR&link=http%3A%2F%2Feu.alawar.com%2Fdownload%2FFarmFrenzy2Pt_13478.exe fetch failed
+http://flash.sonypictures.com/movies/spiderman3/site/content/games/flashgame/main15.swf HTTP 403
+http://tbsila.cdn.turner.com/toonla/images/cnlatam/content/49/game/duelo-dos-clones---ben-10-omniverse/br/duelo-de-clones-pt/Ben10_DuelOfTheDuplicates.swf fetch failed
+http://tbsila.cdn.turner.com/toonla/images/cn30/content/2/game/juegos-cartoon-network-2012/portuguese/cngames.br.2012/game_badges.swf fetch failed
+http://www.addictinggames.com/newGames/shooting-games/sniperteam2/sniperteam2.swf HTTP 404
