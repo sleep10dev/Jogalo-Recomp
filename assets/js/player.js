@@ -213,8 +213,27 @@
         if (event.key === "Escape" && stage.classList.contains("is-pseudo-fullscreen")) exitFull();
     });
 
+    /* ---------- controles virtuais (touchscreen) ---------- */
+    function startPad() {
+        if (window.JogaloPad) {
+            window.JogaloPad.mount(stage, type);
+            return;
+        }
+        var script = document.createElement("script");
+        script.src = J.root + "assets/js/gamepad.js";
+        script.addEventListener("load", function () {
+            if (window.JogaloPad) window.JogaloPad.mount(stage, type);
+        });
+        document.head.appendChild(script);
+    }
+
+    window.addEventListener("pagehide", function () {
+        if (window.JogaloPad) window.JogaloPad.unmount();
+    });
+
     window.addEventListener("resize", fit);
     fit();
     if (type === "swf") startSwf();
     else startIframe();
+    startPad();
 })();

@@ -1,0 +1,214 @@
+/* Jogalo — controles virtuais na tela (touchscreen).
+   Camada fixa, sem capturar toques fora dos botões: o jogo continua jogável por toque
+   ou mouse no meio da tela. */
+
+.jpad {
+    position: fixed;
+    inset: 0;
+    z-index: 40;
+    pointer-events: none;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --pad-size: clamp(126px, 34vmin, 178px);
+    --btn: clamp(40px, 11vmin, 58px);
+    --ink: #0f172a;
+    --skin: rgba(15, 23, 42, 0.42);
+    --skin-strong: rgba(15, 23, 42, 0.72);
+    --line: rgba(255, 255, 255, 0.34);
+    opacity: 0.72;
+    transition: opacity 0.15s ease;
+}
+
+.jpad:active,
+.jpad.is-live {
+    opacity: 0.94;
+}
+
+.jpad__side {
+    position: absolute;
+    left: 0;
+    top: 0;
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    pointer-events: none;
+}
+
+.jpad__side--actions {
+    flex-direction: column-reverse;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+/* ---------- D-pad ---------- */
+
+.jpad__dpad {
+    position: relative;
+    width: var(--pad-size);
+    height: var(--pad-size);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 3px;
+    pointer-events: none;
+}
+
+.jpad__dpad-hub {
+    grid-area: 2 / 2;
+    border-radius: 50%;
+    background: rgba(15, 23, 42, 0.22);
+}
+
+.jpad__btn {
+    pointer-events: auto;
+    touch-action: none;
+    border: 2px solid var(--line);
+    background: var(--skin);
+    color: #fff;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font: inherit;
+    font-size: clamp(13px, 3.4vmin, 17px);
+    font-weight: 700;
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.28);
+    transition: transform 0.06s ease, background 0.06s ease;
+    cursor: pointer;
+}
+
+.jpad__btn.is-down {
+    background: var(--skin-strong);
+    transform: scale(0.94);
+}
+
+.jpad__btn--dir {
+    width: 100%;
+    height: 100%;
+    border-radius: 14px;
+}
+
+.jpad__btn--u { grid-area: 1 / 2; }
+.jpad__btn--l { grid-area: 2 / 1; }
+.jpad__btn--r { grid-area: 2 / 3; }
+.jpad__btn--d { grid-area: 3 / 2; }
+
+.jpad__btn--dir span {
+    width: 0;
+    height: 0;
+    border: 0 solid transparent;
+    display: block;
+}
+
+.jpad__btn--u span { border-width: 0 7px 10px; border-bottom-color: #fff; }
+.jpad__btn--d span { border-width: 10px 7px 0; border-top-color: #fff; }
+.jpad__btn--l span { border-width: 7px 10px 7px 0; border-right-color: #fff; }
+.jpad__btn--r span { border-width: 7px 0 7px 10px; border-left-color: #fff; }
+
+/* ---------- botões de ação ---------- */
+
+.jpad__actions {
+    display: flex;
+    flex-flow: row wrap-reverse;
+    justify-content: flex-end;
+    align-items: flex-end;
+    gap: 10px;
+    max-width: calc(var(--btn) * 3 + 24px);
+    pointer-events: none;
+}
+
+.jpad__btn--action {
+    width: calc(var(--btn) * 1.18);
+    height: calc(var(--btn) * 1.18);
+    border-radius: 50%;
+    background: rgba(37, 99, 235, 0.62);
+}
+
+.jpad__btn--action:nth-child(2) { background: rgba(16, 185, 129, 0.62); }
+.jpad__btn--action:nth-child(3) { background: rgba(245, 158, 11, 0.66); }
+
+.jpad__btn--small {
+    width: var(--btn);
+    height: var(--btn);
+    border-radius: 50%;
+    font-size: clamp(10px, 2.6vmin, 12px);
+    background: rgba(71, 85, 105, 0.6);
+}
+
+/* ---------- atalhos (L6) ---------- */
+
+.jpad__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+    pointer-events: none;
+}
+
+.jpad__btn--key {
+    width: calc(var(--btn) * 0.78);
+    height: calc(var(--btn) * 0.78);
+    border-radius: 10px;
+    font-size: clamp(11px, 2.8vmin, 14px);
+    background: rgba(51, 65, 85, 0.58);
+}
+
+/* ---------- mostrar/ocultar ---------- */
+
+.jpad__toggle {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid var(--line);
+    background: rgba(15, 23, 42, 0.45);
+    color: #fff;
+    font-size: 17px;
+    line-height: 1;
+    pointer-events: auto;
+    touch-action: none;
+    cursor: pointer;
+    opacity: 0.55;
+}
+
+.jpad__toggle:active {
+    opacity: 1;
+}
+
+.jpad.is-hidden .jpad__side {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.jpad.is-hidden .jpad__btn {
+    pointer-events: none;
+}
+
+.jpad--minimal .jpad__dpad {
+    --pad-size: clamp(96px, 24vmin, 132px);
+    opacity: 0.55;
+}
+
+.jpad--peek {
+    opacity: 0.35;
+}
+
+/* telas muito baixas (paisagem em celular pequeno): encolhe tudo */
+@media (max-height: 420px) {
+    .jpad {
+        --pad-size: clamp(104px, 26vmin, 132px);
+        --btn: clamp(34px, 9vmin, 46px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .jpad__btn {
+        transition: none;
+    }
+}

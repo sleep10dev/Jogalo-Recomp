@@ -6,10 +6,12 @@ import android.content.res.AssetManager;
 import android.graphics.Color;
 import android.os.Build;
 import android.os.Bundle;
+import android.os.SystemClock;
 import android.view.KeyEvent;
 import android.view.View;
 import android.view.Window;
 import android.view.WindowManager;
+import android.webkit.JavascriptInterface;
 import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebResourceResponse;
@@ -90,6 +92,10 @@ public class MainActivity extends Activity {
         s.setBuiltInZoomControls(false);
         s.setMixedContentMode(WebSettings.MIXED_CONTENT_ALWAYS_ALLOW);
         s.setCacheMode(WebSettings.LOAD_DEFAULT);
+
+        web.setFocusable(true);
+        web.setFocusableInTouchMode(true);
+        web.addJavascriptInterface(new PadBridge(), "JogaloNative");
 
         web.setWebViewClient(new WebViewClient() {
             @Override
@@ -174,6 +180,29 @@ public class MainActivity extends Activity {
             if (mime != null) return mime;
         }
         return "application/octet-stream";
+    }
+
+    /**
+     * Ponte dos controles virtuais: o pad HTML chama JogaloNative.key("SPACE", true).
+     * A tecla entra no motor do WebView (dispatchKeyEvent), então alcança também os
+     * jogos HTML5 que rodam em iframe de outra origem — o mesmo caminho de um teclado físico.
+     */
+    private final class PadBridge {
+        @JavascriptInterface
+        public boolean key(String name, boolean down) {
+            final int code = KeyEvent.keyCodeFromString("KEYCODE_" + name);
+            if (code == KeyEvent.KEYCODE_UNKNOWN) return false;
+            web.post(new Runnable() {
+                @Override
+                public void run() {
+                    long now = SystemClock.uptimeMillis();
+                    KeyEvent event = new KeyEvent(now, now, down ? KeyEvent.ACTION_DOWN : KeyEvent.ACTION_UP, code, 0);
+                    web.requestFocus();
+                    web.dispatchKeyEvent(event);
+                }
+            });
+            return true;
+        }
     }
 
     @Override

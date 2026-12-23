@@ -1,7 +1,7 @@
 {
   "name": "jogalo-reborn",
   "productName": "Jogalo Reborn",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Jogalo Reborn — 2.489 jogos do portal Jogalo com Ruffle embutido, para desktop e Android.",
   "main": "desktop/main.cjs",
   "private": true,

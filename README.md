@@ -23,7 +23,7 @@ Baixe `JogaloReborn-win-x64.zip` em [Releases](../../releases), extraia e execut
 
 ### Android
 
-Baixe `JogaloReborn.apk` em [Releases](../../releases) e instale (Android 6.0+). O app abre o mesmo site em tela cheia, com os jogos do starter pack já embutidos.
+Baixe `JogaloReborn.apk` em [Releases](../../releases) e instale (Android 6.0+). O app abre o mesmo site em tela cheia, com os jogos do starter pack já embutidos. Os jogos que dependem de teclado ganham controles virtuais na tela (veja abaixo).
 
 ## Starter pack (jogos offline)
 
@@ -41,6 +41,9 @@ busca/  favoritos/  recentes/  canais/
 assets/css/jogalo.css      estilo (identidade original)
 assets/js/site.js          menu, busca, favoritos, histórico
 assets/js/player.js        player HTML5 (iframe) + Flash (Ruffle)
+assets/js/gamepad.js       controles virtuais (touchscreen) dos jogos de teclado
+assets/css/gamepad.css     estilo dos controles virtuais
+data/controls-map.json     jogo → arquétipo de pad + teclas reais
 assets/img/                capas, ícones dos canais, logos
 assets/swf/                SWFs do starter pack (fora do Git)
 assets/vendor/ruffle/      Ruffle 0.8.0 local
@@ -82,11 +85,36 @@ node tools/pack-site.mjs  # monta dist/web para os empacotamentos
 
 Busca com sugestões instantâneas · categorias · favoritos · histórico · tela cheia (atalho `F`) · controles traduzidos · layout responsivo (6→2 colunas) · acessibilidade (skip link, landmarks, `aria-pressed`, foco visível) · Ruffle local · sem dependências de runtime externas.
 
+## Controles virtuais (touchscreen)
+
+Dos 2.489 jogos do catálogo, **1.303 dependem de teclado** — e 1.192 deles só funcionam assim. No celular, esses jogos recebem controles na tela automaticamente; os outros 839 (mouse/toque) continuam sem nenhum overlay, e no desktop nada muda.
+
+O mapeamento não é genérico: `data/controls-map.json` guarda, por jogo, o arquétipo de pad e as teclas reais detectadas no binário do SWF (além dos controles publicados no portal original). São 8 arquétipos:
+
+| Pad | Quando | Layout |
+| --- | --- | --- |
+| L1 | plataforma, corrida, ação | D-pad + botão A |
+| L2 | ação + correr/frear | D-pad + A + B |
+| L3 | tiro/veículo com habilidade | D-pad + A + B + C |
+| L4 | 2 jogadores no mesmo aparelho | dois D-pads (setas e WASD) |
+| L5 | menus/quiz | D-pad + OK (Enter) + esc |
+| L6 | FPS/io/GTA | D-pad + ações + grade de atalhos |
+| L7 | forca, caça-palavras | teclado de texto na tela |
+| T1 | jogo de toque com ajuste fino | D-pad mínimo opcional |
+
+Como as teclas chegam ao jogo:
+
+- **Flash (Ruffle) e HTML5 da mesma origem:** eventos `keydown`/`keyup` sintéticos no elemento do player, com `key`, `code`, `keyCode` e `which` preenchidos. O Ruffle não exige eventos confiáveis — ele mesmo usa `KeyboardEvent` sintético no teclado virtual dele.
+- **HTML5 de outra origem (iframe de terceiros):** só é possível pelo motor. No app Android, o pad chama `JogaloNative.key("DPAD_LEFT", true)` e o `MainActivity` entrega via `WebView.dispatchKeyEvent` — o mesmo caminho de um teclado físico, que alcança o frame com foco.
+
+Cuidados já implementados: tecla solta ao perder foco/visibilidade, `touch-action: none`, sem auto-repeat sintético, controles ancorados no palco (e tela cheia automática no celular), botão para ocultar (preferência salva em `localStorage`).
+
 ## Limites conhecidos
 
 - 18 jogos Flash cujo SWF não existe mais na origem foram removidos do catálogo.
 - Jogos HTML5 dependem dos provedores originais (internet).
 - O catálogo cobre até 36 jogos por canal; o site original tinha ~20 mil URLs.
+- 346 jogos ficaram inconclusivos na auditoria de controles: iframes de terceiros sem documentação e SWFs com código carregado em runtime.
 - Os jogos pertencem aos seus autores; este projeto é de preservação e não redistribui nada com fins comerciais.
 
 ## Créditos
